@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <soap:Body>
+        <EditVacancy>
+            <vacancy_id>150562211</vacancy_id>
+            <code>1763</code>
+            <html_comment>test html comment edit</html_comment>
+            <comment>test comment edit</comment>
+            <contact_email/>
+            <contact_fullname/>
+            <contact_phone/>
+            <location_id>rus.50</location_id>
+            <address>Москва</address>
+            <office_id/>
+            <max_age/>
+            <max_salary>60000</max_salary>
+            <min_age/>
+            <min_exp_years/>
+            <min_salary>25000</min_salary>
+            <org_name/>
+            <position_name>Руководитель отдела</position_name>
+            <profession_id/>
+            <publish_days>30</publish_days>
+            <educ_type_id/>
+            <position_type_id/>
+            <work_type_id>1</work_type_id>
+            <work_schedule_type_id>1</work_schedule_type_id>
+            <salary_currency_id>RUR</salary_currency_id>
+            <recruit_type_id/>
+        </EditVacancy>
+    </soap:Body>
+</soap:Envelope>
